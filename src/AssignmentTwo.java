@@ -3,7 +3,7 @@
  *
  * Submission details (fill in before submitting):
  *   MySCU username : ziangdong  (rename the project folder to A2-<username>)
- *   GitHub repo    : <paste your private repository link here>
+ *   GitHub repo    : https://github.com/ziang068/A2-Ziang-Dong
  *   Video link     : <paste your OneDrive shareable link here>
  *   WakaTime report: attached separately as A2-<username>-WakaTime.[png/jpg/pdf]
  *
